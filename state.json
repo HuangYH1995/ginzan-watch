@@ -1,4 +1,8 @@
 {
- "open": {},
+ "open": {
+  "官網|能登屋旅館|2027-01-02": "https://reserve.489ban.net/client/notoyaryokan/0/plan/search?date=2027-01-02&numberOfNights=1&roomCount=1",
+  "官網|能登屋旅館|2027-01-03": "https://reserve.489ban.net/client/notoyaryokan/0/plan/search?date=2027-01-03&numberOfNights=1&roomCount=1",
+  "官網|能登屋旅館|2027-01-04": "https://reserve.489ban.net/client/notoyaryokan/0/plan/search?date=2027-01-04&numberOfNights=1&roomCount=1"
+ },
  "week": "2026-W50"
 }
